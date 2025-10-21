@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoteleando siempre</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="reservas.css">
+  <link rel="stylesheet" href="listaBusqueda.css">
+  <link rel="stylesheet" href="ticket.css">
+</head>
+
+<body>
+
+  <section id="home" class="home">
+    <nav class="navbar">
+      <div class="navbar-logo">
+        <img src="images/hoteleando.png" alt="Logo Hoteleando">
+        <span>Hoteleando para su viajes</span>
+      </div>
+      <div class="navbar-links">
+        <a href="#registro">Registrarse</a>
+        <a href="#login">Iniciar Sesión</a>
+      </div>
+    </nav>
+
+    <div class="home-content">
+      <h1>Busca tu hotel</h1>
+      <div class="search-bar">
+        <input type="text" placeholder="Encuentra tu hotel">
+        <button>Buscar</button>
+      </div>
+
+      <h2>Recomendaciones</h2>
+      <div class="recomendaciones">
+        <div class="card"></div>
+        <div class="card"></div>
+        <div class="card"></div>
+      </div>
+
+      <div class="info-extra">
+        <div class="box">
+          <h4>Servicio al cliente</h4>
+          <ul>
+            <li>Ticket</li>
+            <li>Comunícate con un asesor</li>
+          </ul>
+        </div>
+
+        <div class="box">
+          <h4>Términos y condiciones</h4>
+          <ul>
+            <li>Privacidad</li>
+            <li>Términos y condiciones</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO LOGIN -->
+  <div id="login" class="bloque-formulario">
+    <form class="form">
+      <h2>Iniciar Sesión</h2>
+
+      <label for="correo-login">Correo electrónico</label>
+      <input type="email" id="correo-login" placeholder="Ingrese su correo">
+
+      <label for="contraseña-login">Contraseña</label>
+      <input type="password" id="contraseña-login" placeholder="Ingrese su contraseña">
+
+      <div class="recuperar">
+        <a href="#">¿Olvidó su contraseña?</a>
+      </div>
+
+      <div class="acciones">
+        <button type="submit" class="login-btn">Ingresar</button>
+        <button type="reset" class="cancel-btn">Cancelar</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- FORMULARIO REGISTRO -->
+  <div id="registro" class="bloque-formulario">
+    <form class="form">
+      <h2>Registro de Usuario</h2>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <input type="text" placeholder="Nombre" id="nombre">
+        </div>
+        <div class="form-group">
+          <label for="apellido">Apellido</label>
+          <input type="text" placeholder="Apellido" id="apellido">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="cedula">Cédula</label>
+          <input type="text" placeholder="Cédula" id="cedula">
+        </div>
+        <div class="form-group">
+          <label for="fecha">Fecha de nacimiento</label>
+          <input type="date" id="fecha">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" placeholder="Correo" id="correo">
+        </div>
+        <div class="form-group">
+          <label for="contacto">Número de contacto</label>
+          <input type="text" placeholder="Contacto" id="contacto">
+        </div>
+      </div>
+
+      <label for="contraseña">Contraseña</label>
+      <input type="password" placeholder="Contraseña" id="contraseña">
+
+      <div class="terminos">
+        <input type="checkbox" id="terminos">
+        <label for="terminos">Aceptar términos y condiciones</label>
+      </div>
+
+      <div class="acciones">
+        <button type="submit" class="register-btn">Registrar</button>
+        <button type="reset" class="cancel-btn">Cancelar</button>
+      </div>
+    </form>
+  </div>
+  <!-- RESERVAS -->
+  <section id="reservas" class="reservas">
+    <div class="reservas-container">
+
+      <!-- Columna izquierda -->
+      <div class="reservas-left">
+        <h3>Elije una habitación</h3>
+        <input type="text" placeholder="Número o tipo de habitación">
+
+        <h3>Días a elegir</h3>
+        <input type="date">
+        <input type="date">
+
+        <h3>Reseñas</h3>
+        <ul>
+          <li>GYM</li>
+          <li>Restaurante</li>
+          <li>Servicio a la habitación</li>
+        </ul>
+      </div>
+
+      <!-- Columna central -->
+      <div class="reservas-center">
+        <img src="images/hoteleando.png" alt="Imagen del hotel">
+      </div>
+
+      <!-- Columna derecha -->
+      <div class="reservas-right">
+        <h3>Hotel El Buen Descanso</h3>
+        <p><strong>Teléfono:</strong> 0022200036</p>
+        <p><strong>Dirección:</strong> Avenida Siempre Viva</p>
+
+        <div class="acciones">
+          <button class="btn-reservar">Reservar</button>
+          <button class="btn-cancelar">Cancelar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LISTADO BÚSQUEDA -->
+
+  <section id="listado" class="listado">
+
+  <!-- Navbar solo con logo -->
+  <nav class="navbar listado-navbar">
+    <div class="navbar-logo">
+      <img src="images/hoteleando.png" alt="Logo Hoteleando">
+      <span>Hoteleando</span>
+    </div>
+  </nav>
+
+  <div class="listado-container">
+    <!-- Columna izquierda -->
+    <div class="listado-left">
+      <h2>Lista de la búsqueda</h2>
+
+      <h3>Hoteles recomendados</h3>
+      <div class="hoteles-recomendados">
+        <div class="hotel-card">
+          <div class="imagen"></div>
+          <p>Hotel la pirámide</p>
+        </div>
+        <div class="hotel-card">
+          <div class="imagen"></div>
+          <p>La joya hotel</p>
+        </div>
+        <div class="hotel-card">
+          <div class="imagen"></div>
+          <p>Hotel indiana</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Columna derecha -->
+    <div class="listado-right">
+      <img src="images/hoteleando.png" alt="Logo Hoteleando" class="logo-lateral">
+      <ul>
+        <li>Hotel el descanso</li>
+        <li>Hotel premium</li>
+        <li>Hotel dubai</li>
+        <li>Hotel vida buena</li>
+        <li>Hotel la 70</li>
+        <li>Hotel luxury</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- BOTÓN CANCELAR -->
+  <div class="acciones-listado">
+    <button class="cancel-btn">Cancelar</button>
+  </div>
+
+    <!-- ticket -->
+</section>
+<section id="soporte" class="soporte">
+  <nav class="navbar soporte-navbar">
+    <div class="navbar-logo">
+      <img src="images/hoteleando.png" alt="Logo Hoteleando">
+      <span>Hoteleando</span>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO -->
+  <div class="soporte-container">
+    <p class="intro">Hoteleando estamos trabajando para ti!!!</p>
+    <h2>Crea tu ticket</h2>
+
+    <form class="soporte-form">
+      <input type="text" placeholder="Nombre completo" required>
+      <input type="email" placeholder="Correo electrónico" required>
+      <textarea rows="6" placeholder="Escribe tu problema que pronto lo resolveremos!!!" required></textarea>
+
+      <div class="acciones-soporte">
+        <button type="submit" class="enviar-btn">Enviar</button>
+        <button type="reset" class="cancel-btn">Cancelar</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+</html>
+
+</body>
